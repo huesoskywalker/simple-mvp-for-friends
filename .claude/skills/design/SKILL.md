@@ -34,7 +34,7 @@ Put them into the shadcn variables in `app/globals.css`. Components use those va
 - **Phone first.** Design at 375px wide, then use the extra room on larger screens. Nothing scrolls sideways.
 - **Hierarchy from size, weight and space.** Use at most three text sizes on a screen. Try space before adding a line, a box or a colour.
 - **Consistent spacing.** Use Tailwind's scale, with the same gap for the same relationship. Related things sit closer together.
-- **shadcn first.** Use its button, input and dialog before building your own. The same action looks the same everywhere.
+- **shadcn first.** Use its button, input and dialog before building your own. The same action looks the same everywhere. A link that looks like a button is `<Button nativeButton={false} render={<Link href="…" />}>`.
 - **All states.** Empty says what will be here and how to add the first one. Errors say what happened and what to do. Show loading only if there is a real wait.
 - **Everyone can use it.** Readable contrast, a label on every field, visible keyboard focus, and touch targets at least 44px high.
 

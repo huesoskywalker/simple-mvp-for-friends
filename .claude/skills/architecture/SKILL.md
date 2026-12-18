@@ -13,7 +13,7 @@ Before writing the app's first feature, read `example.md` (this folder). After t
 One folder per feature, `features/<name>/`:
 
 - `types.ts`: zod schemas, their types, and the messages the person reads.
-- `repository.ts`: the only file that reads or writes data (through `lib/json-store.ts` for now). Keep its function names stable: `/database` rewrites only this file.
+- `repository.ts`: the only file that reads or writes data (through `lib/json-store.ts`, or Supabase once `/database` has run). Keep its function names stable: `/database` rewrites only this file.
 - `service.ts`: the product's rules, such as sorting, totals and what is allowed. No React, no Next.
 - `actions.ts`: `'use server'`. Check the input with zod, call the service, `refresh()`, return an `ActionResult` (`lib/action-result.ts`).
 - `components/`: the feature's pieces.

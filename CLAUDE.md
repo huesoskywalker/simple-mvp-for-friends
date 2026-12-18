@@ -31,7 +31,7 @@ Published without a database, saved data does not work or does not last. Before 
 
 ## Commands
 
-Run one plain command at a time, without pipes, chains or redirects. Combined commands trigger permission pop-ups they can't judge.
+Run one plain command at a time, without pipes, chains or redirects, and change files with the editing tools, never with a script. Anything else triggers permission pop-ups they can't judge.
 
 ## Code
 
