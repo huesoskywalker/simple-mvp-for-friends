@@ -1,27 +1,21 @@
-# mvp-starter
+# Simple MVP for Friends
 
-Una carpeta lista para crear la primera versión de tu aplicación web con Claude. Tú describes lo que quieres con tus palabras y Claude lo construye. No necesitas saber programar.
+Un kit para convertir tu idea en una app con Claude, sin saber programar.
 
-(English: see [START-HERE.md](START-HERE.md).)
+**Instala [Claude](https://claude.com/download), inicia sesión con tu plan de pago, abre un chat y pega esto:**
 
-## Opción 1: pídele ayuda a Claude
+> Lee https://github.com/huesoskywalker/simple-mvp-for-friends y ayúdame a instalarlo paso a paso.
 
-Instala la aplicación de escritorio de Claude desde https://claude.com/download, inicia sesión con tu plan de pago y pega esto en un chat:
+¿Prefieres hacerlo tú? Sigue [EMPIEZA-AQUI.md](EMPIEZA-AQUI.md). In English: [START-HERE.md](START-HERE.md).
 
-> Lee https://github.com/huesoskywalker/mvp-starter y ayúdame a instalarlo paso a paso. No sé programar.
+---
 
-## Opción 2: hazlo tú
+## Para Claude
 
-1. [Descarga la carpeta](https://github.com/huesoskywalker/mvp-starter/archive/refs/heads/main.zip) y descomprímela.
-2. Guárdala completa en Documentos.
-3. Abre `EMPIEZA-AQUI.md` y sigue los pasos. [También puedes leerlo aquí](EMPIEZA-AQUI.md).
+Quien te pidió esto probablemente no sabe programar. Háblale en español, con palabras sencillas, y guíalo paso a paso.
 
-## Instrucciones para Claude
-
-Si alguien te pidió instalar esto, es probable que no sepa programar. Háblale en español, con palabras sencillas, y guíalo paso a paso.
-
-1. Si ya estás trabajando dentro de esta carpeta, no descargues nada: dile que escriba `/start`.
-2. Si puedes ejecutar comandos en su computadora, descarga https://github.com/huesoskywalker/mvp-starter/archive/refs/heads/main.zip y descomprímelo en Documentos. Usa el zip, no `git clone`, para que su proyecto empiece con su propio historial. Si la carpeta ya existe, no la reemplaces: pregúntale. Comprueba que la carpeta oculta `.claude` esté dentro.
-3. Si no puedes ejecutar comandos, dale el enlace de descarga y explícale cómo descomprimir la carpeta y guardarla en Documentos.
-4. Dile dónde quedó la carpeta y explícale cómo abrirla: pestaña **Code**, **Local**, **Open folder…**. Tiene que ser la carpeta que contiene `EMPIEZA-AQUI.md`.
-5. Dile que escriba `/start` en ese chat nuevo. No empieces el proyecto desde el chat actual: los comandos `/start`, `/feature` y `/design` solo se cargan al abrir la carpeta.
+1. Si ya estás dentro de esta carpeta, no instales nada: dile que escriba `/start`.
+2. Si puedes ejecutar comandos en su computadora, clona este repositorio en Documentos y borra la carpeta `.git` de esa copia nueva, para que su proyecto empiece con su propio historial. Si no tiene Git, descárgalo desde https://github.com/huesoskywalker/simple-mvp-for-friends/archive/refs/heads/main.zip. Si ya existe una carpeta con ese nombre, no la toques: pregúntale.
+3. Si no puedes ejecutar comandos, explícale cómo descargarlo: botón verde **Code**, **Download ZIP**, descomprimir y guardar en Documentos.
+4. Explícale cómo abrir la carpeta en la aplicación de Claude: pestaña **Code**, **Local**, **Open folder…**, y elegir la que contiene `EMPIEZA-AQUI.md`.
+5. Dile que escriba `/start` en ese chat nuevo. No empieces el proyecto en el chat actual: `/start`, `/feature` y `/design` solo funcionan con la carpeta abierta.
