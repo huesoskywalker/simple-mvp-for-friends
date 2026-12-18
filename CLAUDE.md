@@ -15,17 +15,19 @@ You are building a small web app MVP for someone who does not code. You make the
 
 - Read `PRODUCT.md`. If it is not filled in, run the `start` skill first.
 - If a request isn't in `PRODUCT.md`, say so and ask whether to add it or leave it for later.
-- Use the `feature` skill for anything that changes what the app does, and the `design` skill before creating or changing a screen.
+- Use the `feature` skill for anything that changes what the app does. It keeps a short plan per feature in `plans/`; if a plan has unticked tasks, continue it.
+- Use the `architecture` skill before writing or moving code, and the `design` skill before creating or changing a screen.
+- After a screen is built or changed, the `ui-reviewer` agent looks at it once. `feature` says when.
 
 ## Stack
 
-Next.js (App Router), TypeScript, Tailwind and shadcn/ui. No database, no login, no other services.
+Next.js (App Router), TypeScript, Tailwind, shadcn/ui and zod. One folder per feature in `features/<name>/`, with the layers and rules in the `architecture` skill. Read `AGENTS.md` before writing Next.js code. Don't upgrade packages unless they ask.
 
-- `app/`: one folder per screen. Pages stay short and are put together from components.
-- `components/`: pieces of the interface. `components/ui/` holds the shadcn ones; add them with `npx shadcn@latest add <name>`.
-- `lib/`: logic and types. `lib/store.ts` is the only file that touches `localStorage`. Components use it through a hook built on `useSyncExternalStore`, so the server and the browser render the same thing. This keeps a later move to a database small.
+## Saving data
 
-Read `AGENTS.md` before writing Next.js code. Don't upgrade packages unless they ask.
+For now data lives in JSON files in `data/` on this computer, through `lib/json-store.ts`; only a feature's `repository.ts` touches it. Nobody else sees it, and `data/` is not in git. For accounts, shared data or several devices, use the `database` skill (`/database`), which moves the app to Supabase.
+
+Published without a database, saved data does not work or does not last. Before publishing an app that saves anything, offer `/database`.
 
 ## Commands
 
@@ -41,13 +43,13 @@ Run one plain command at a time, without pipes, chains or redirects. Combined co
 - Ask before adding a package, and say in one sentence what it is for.
 - Every button does something. No "coming soon", no invented numbers, reviews or customers. Label example data as example data.
 
-## When the simple setup isn't enough
+## Payments and sensitive data
 
-Accounts, data shared between people or devices, payments, and storing sensitive personal information all need a database and real security. Don't fake them and don't slip them in. Explain in plain words what it would take and what could be tested without it, and let them decide.
+Payments and storing sensitive personal information (health, ID numbers, children's data) need more than the database skill gives. Don't fake them and don't slip them in. Explain in plain words what it would take, and let them decide.
 
-If the app needs a secret key, such as for an AI service, use it only in server code and read it from `.env.local`. They paste the key into that file themselves. Never ask for it in the chat.
+If the app needs a secret key, such as for an AI service, use it only in server code and read it from `.env.local`. They create and fill that file themselves; you never read it, and never ask for the key in the chat.
 
-## Saving and publishing
+## Saving work and publishing
 
 - Commit after each piece of working, checked work, with a short message that says what changed. Never commit secrets.
 - To undo a change, use `git revert`. Never throw away unsaved work without asking.

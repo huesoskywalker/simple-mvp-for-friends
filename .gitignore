@@ -30,6 +30,15 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
+# what people type into the app while it has no database
+/data/
+
+# one-time copy of that data into the database
+/supabase/import.sql
+
+# pictures the ui-reviewer takes
+/screenshots/
+
 # env files (can opt-in for committing if needed)
 .env*
 

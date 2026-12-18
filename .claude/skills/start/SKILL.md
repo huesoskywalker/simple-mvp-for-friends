@@ -15,10 +15,10 @@ Ask these one at a time, in Spanish and in plain words. Skip any they have alrea
 2. Who is it for? Ask for one specific kind of person.
 3. What do those people do today instead, and what is annoying about it?
 4. What is the one thing someone must be able to do in the first version?
-5. Will people need to log in, or see things other people added?
+5. Will people need to log in, or see things other people added? (It doesn't block anything.)
 6. Is there an app or website whose look they like? What do they like about it?
 
-If an answer is vague, ask for an example. If the answer to 5 is yes, explain that this first version keeps data in one browser, and agree on what can be tested that way. If the idea makes no sense without shared data, say so now, before building anything.
+If an answer is vague, ask for an example. If the answer to 5 is yes, recommend building first with the data saved on this computer, because it is faster, and adding accounts later with `/database`. Say plainly that until then other people can't use the app from their own devices. Note it in `PRODUCT.md` under **Fuera de esta versión**.
 
 ## 2. Cut it down
 
@@ -36,14 +36,14 @@ Run `node -v` and `git --version`. Node must be version 22 or newer. If either i
 
 ## 5. Set up the app
 
-The blank app is already in this folder: Next.js, Tailwind and shadcn/ui, with versions that work together. Don't recreate it.
+The blank app is already in this folder: Next.js, Tailwind and shadcn/ui, with versions that work together. Don't recreate it. Data is saved in JSON files in `data/` through `lib/json-store.ts`; code goes where the `architecture` skill says.
 
 1. Run `npm install`. Peer dependency warnings are harmless.
-2. Apply the look to `app/globals.css` and `app/layout.tsx`. Set the page title and description, and set `lang` on the `<html>` tag to the app's language (`es` for Spanish).
+2. Apply the look to `app/globals.css` and `app/layout.tsx`, following the `design` skill (replace the placeholder font). Set the page title and description, and set `lang` on the `<html>` tag to the app's language (`es` for Spanish).
 3. Make `app/page.tsx` a simple first page: the product's name and one true sentence about it. Build no features yet.
 4. Run `npm run lint` and `npm run build`, and fix what they report.
 5. Run `git init` if this isn't a git repository yet, then commit. If git asks for a name and email, ask them what to use and set it for this project only.
 
 ## 6. Hand over
 
-Open the app in the browser and check that it loads. Tell them what they are looking at, name the first feature on the list, and suggest they start a new chat and type `/feature` to build it.
+Open the app in the browser and check that it loads. Tell them what they are looking at, name the first feature on the list, and suggest they start a new chat and type `/feature` to build it. Mention that `/database` is there for when they want accounts or shared data.

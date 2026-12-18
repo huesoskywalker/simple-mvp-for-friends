@@ -12,7 +12,8 @@
       "Bash(git diff *)",
       "Bash(git log *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(npx -y playwright@latest screenshot *)"
     ],
     "deny": [
       "Read(.env)",

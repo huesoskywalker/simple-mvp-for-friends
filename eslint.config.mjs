@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Templates that the skills copy into the app.
+    ".claude/**",
   ]),
 ]);
 

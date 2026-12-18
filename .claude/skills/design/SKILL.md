@@ -9,13 +9,22 @@ The **Estilo** section of `PRODUCT.md` is the source for style. If it is empty, 
 
 ## Choose the look
 
-Base it on who the product is for and the examples the user likes. Write these five lines, in Spanish, under **Estilo**:
+1. **Tool or page?** Decide whether the screen is a tool people use (calm, easy to scan; the style lives in details) or a page that must convince (may be bolder).
+2. **Who, where, in what light.** Write one sentence on who uses it, where and in what light. Let it decide light or dark and the density.
+3. **Colour and font from the subject.** Take them from the subject's own world or the examples the person likes, not from the category's cliché. Test: if someone could guess the look from the category alone, choose again.
+4. **Their words win.** "Simple like Apple Notes" is a valid look; honour it.
 
-- **Feeling**: three words, such as "calm, precise, warm"
-- **Colour**: one accent colour, plus neutrals
-- **Font**: one family from `next/font`
-- **Corners**: one radius
-- **Density**: roomy or compact
+Unless the person asks, avoid what machine-made apps share: a cream background with a serif headline and terracotta; near-black with one neon accent; purple; and the fonts Inter, Geist, Space Grotesk, Playfair Display and DM Sans picked without a reason. The Geist in `app/layout.tsx` is a placeholder: replace it.
+
+Check that text on its background has a 4.5:1 contrast ratio.
+
+Write these five lines, short and in Spanish, under **Estilo**:
+
+- **Sensación**: three words, such as "tranquila, precisa, cálida"
+- **Color**: one accent colour, plus neutrals
+- **Letra**: one family from `next/font`
+- **Esquinas**: one radius
+- **Densidad**: amplia o compacta
 
 Put them into the shadcn variables in `app/globals.css`. Components use those variables (`bg-primary`, `text-muted-foreground`), never one-off colours.
 
